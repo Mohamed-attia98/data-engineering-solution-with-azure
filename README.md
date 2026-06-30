@@ -12,6 +12,7 @@ Designed an end-to-end Azure data pipeline that ingested data from SQL Server us
 - __Automation__:
   - Schedule the pipeline to run daily, ensuring that the data and reports are always up-to-date.
 ## Project life cycle
+![architecture](https://github.com/Mohamed-attia98/data-engineering-solution-with-azure/blob/main/life%20cycle.png)
 
 
 
